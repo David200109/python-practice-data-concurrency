@@ -1,0 +1,140 @@
+Начало file_1.txt
+Загружен file_1.txt
+Начало file_2.txt
+Загружен file_2.txt
+Начало file_3.txt
+Загружен file_3.txt
+Начало file_4.txt
+Загружен file_4.txt
+Начало file_5.txt
+Загружен file_5.txt
+Начало file_6.txt
+Загружен file_6.txt
+Начало file_7.txt
+Загружен file_7.txt
+Начало file_8.txt
+Загружен file_8.txt
+Начало file_9.txt
+Загружен file_9.txt
+Начало file_10.txt
+Загружен file_10.txt
+Файл и время в секундах [('file_1.txt', 0.15), ('file_2.txt', 0.201), ('file_3.txt', 0.25), ('file_4.txt', 0.1), ('file_5.txt', 0.15), ('file_6.txt', 0.201), ('file_7.txt', 0.251), ('file_8.txt', 0.1), ('file_9.txt', 0.15), ('file_10.txt', 0.2)] Максимум 1
+Последовательно, запуск 1: 1.7543 с
+Начало file_1.txt
+Загружен file_1.txt
+Начало file_2.txt
+Загружен file_2.txt
+Начало file_3.txt
+Загружен file_3.txt
+Начало file_4.txt
+Загружен file_4.txt
+Начало file_5.txt
+Загружен file_5.txt
+Начало file_6.txt
+Загружен file_6.txt
+Начало file_7.txt
+Загружен file_7.txt
+Начало file_8.txt
+Загружен file_8.txt
+Начало file_9.txt
+Загружен file_9.txt
+Начало file_10.txt
+Загружен file_10.txt
+Файл и время в секундах [('file_1.txt', 0.151), ('file_2.txt', 0.2), ('file_3.txt', 0.251), ('file_4.txt', 0.101), ('file_5.txt', 0.151), ('file_6.txt', 0.2), ('file_7.txt', 0.25), ('file_8.txt', 0.1), ('file_9.txt', 0.15), ('file_10.txt', 0.201)] Максимум 1
+Последовательно, запуск 2: 1.7550 с
+Последовательно, среднее: 1.7547 с
+Начало file_1.txt
+Начало file_2.txt
+Начало file_3.txt
+Начало file_4.txt
+Начало file_5.txt
+Начало file_6.txt
+Начало file_7.txt
+Начало file_8.txt
+Начало file_9.txt
+Начало file_10.txt
+Загружен file_4.txt
+Загружен file_8.txt
+Загружен file_1.txt
+Загружен file_5.txt
+Загружен file_9.txt
+Загружен file_2.txt
+Загружен file_10.txt
+Загружен file_6.txt
+Загружен file_3.txt
+Загружен file_7.txt
+Файл и время в секундах [('file_1.txt', 0.151), ('file_2.txt', 0.2), ('file_3.txt', 0.251), ('file_4.txt', 0.1), ('file_5.txt', 0.15), ('file_6.txt', 0.2), ('file_7.txt', 0.251), ('file_8.txt', 0.101), ('file_9.txt', 0.15), ('file_10.txt', 0.2)] Максимум 10
+Thread, запуск 1: 0.2519 с
+Начало file_1.txt
+Начало file_2.txt
+Начало file_3.txt
+Начало file_4.txt
+Начало file_5.txt
+Начало file_6.txt
+Начало file_7.txt
+Начало file_8.txt
+Начало file_9.txt
+Начало file_10.txt
+Загружен file_4.txt
+Загружен file_8.txt
+Загружен file_1.txt
+Загружен file_5.txt
+Загружен file_9.txt
+Загружен file_2.txt
+Загружен file_6.txt
+Загружен file_10.txt
+Загружен file_3.txt
+Загружен file_7.txt
+Файл и время в секундах [('file_1.txt', 0.15), ('file_2.txt', 0.2), ('file_3.txt', 0.25), ('file_4.txt', 0.101), ('file_5.txt', 0.151), ('file_6.txt', 0.2), ('file_7.txt', 0.25), ('file_8.txt', 0.101), ('file_9.txt', 0.151), ('file_10.txt', 0.201)] Максимум 10
+Thread, запуск 2: 0.2517 с
+Thread, среднее: 0.2518 с
+Начало file_1.txt
+Начало file_2.txt
+Начало file_3.txt
+Загружен file_1.txt
+Начало file_4.txt
+Загружен file_2.txt
+Начало file_5.txt
+Загружен file_4.txt
+Начало file_6.txt
+Загружен file_3.txt
+Начало file_7.txt
+Загружен file_5.txt
+Начало file_8.txt
+Загружен file_8.txt
+Начало file_9.txt
+Загружен file_6.txt
+Начало file_10.txt
+Загружен file_7.txt
+Загружен file_9.txt
+Загружен file_10.txt
+Файл и время в секундах [('file_1.txt', 0.15), ('file_2.txt', 0.2), ('file_3.txt', 0.251), ('file_4.txt', 0.1), ('file_5.txt', 0.15), ('file_6.txt', 0.201), ('file_7.txt', 0.25), ('file_8.txt', 0.1), ('file_9.txt', 0.15), ('file_10.txt', 0.2)] Максимум 3
+Пул, запуск 1: 0.6526 с
+Начало file_1.txt
+Начало file_2.txt
+Начало file_3.txt
+Загружен file_1.txt
+Начало file_4.txt
+Загружен file_2.txt
+Начало file_5.txt
+Загружен file_3.txt
+Начало file_6.txt
+Загружен file_4.txt
+Начало file_7.txt
+Загружен file_5.txt
+Начало file_8.txt
+Загружен file_6.txt
+Начало file_9.txt
+Загружен file_8.txt
+Начало file_10.txt
+Загружен file_7.txt
+Загружен file_9.txt
+Загружен file_10.txt
+Файл и время в секундах [('file_1.txt', 0.151), ('file_2.txt', 0.2), ('file_3.txt', 0.25), ('file_4.txt', 0.101), ('file_5.txt', 0.15), ('file_6.txt', 0.2), ('file_7.txt', 0.251), ('file_8.txt', 0.101), ('file_9.txt', 0.15), ('file_10.txt', 0.2)] Максимум 3
+Пул, запуск 2: 0.6533 с
+Пул, среднее: 0.6529 с
+Способ               | Среднее, с
+Последовательно      | 1.7547
+Thread               | 0.2518
+Пул                  | 0.6529
+Минимум в этом запуске — Thread
